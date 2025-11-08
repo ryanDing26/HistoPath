@@ -1,0 +1,17 @@
+.env
+.ipynb_checkpoints/
+__pycache__
+histopath/benchmarks
+output
+.env
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.DS_Store
+flagged/

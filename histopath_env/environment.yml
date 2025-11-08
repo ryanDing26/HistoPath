@@ -1,0 +1,33 @@
+name: histopath
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # Core dependencies
+      - requests
+      - pandas
+      - numpy
+      - pydantic>=2.0
+
+      # LangChain ecosystem
+      - langchain
+      - langchain_core
+      - langchain-core
+      - langchain-openai
+      - langchain-anthropic
+      - langchain-ollama
+      - langchain-huggingface
+      - langgraph
+      # OpenAI + Anthropic API SDKs
+      - openai
+      - anthropic
+      - dotenv
+      # LazySlide (histopathology toolkit)
+      - lazyslide
+      # packages for prism
+      - environ
+      - protobuf
+      - sacremoses
